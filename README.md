@@ -64,4 +64,6 @@ Also means that for others buying thes parts, they will most likely be more expe
 | JLCPCB | $1.80 |
 | **Total** | **$96.18** |
 | | |
-|`(Not included in grant money)` Batteries | ~$35|
+|`(Not included in grant money)` Batteries | ~$35
+
+[BOM.csv](BOM.csv) is the Half Life project grant, as that cannot be changed, as it gets overwritten during syncs, so have the updated BOM of what I purchsed in [BOM_what_i_purchsed.csv](BOM_what_i_purchsed.csv)
