@@ -66,4 +66,4 @@ Also means that for others buying thes parts, they will most likely be more expe
 | | |
 |`(Not included in grant money)` Batteries | ~$35
 
-[BOM.csv](BOM.csv) is the Half Life project grant, as that cannot be changed, as it gets overwritten during syncs, so have the updated BOM of what I purchsed in [BOM_what_i_purchsed.csv](BOM_what_i_purchsed.csv)
+[BOM.csv](BOM.csv) is the Half Life project grant, as that cannot be changed, as it gets overwritten during syncs, so have the updated BOM of what I purchsed in [BOM_what_i_purchased.csv](BOM_what_i_purchased.csv)
