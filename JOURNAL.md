@@ -614,3 +614,6 @@ Will need to figure out how to properly intergrate the rest of the code next.
 Also do still need to redo that one faulty solder connection I found before I can actually test anything else.
 
 But the USB C soldering iron should arrive tommorow... so imma lock in then.
+
+
+Also what I did very much appreciate is that the actual firmware transfer from the pc to the esp32c6 is really fast - looked into it, and its meant to do it at usb2.0 speeds. Crazy stuff. Especially as before for some projects I'd have to crank up the upload baud rate to 921,600 and id still be waiting a bit (but those took decades to compile)
