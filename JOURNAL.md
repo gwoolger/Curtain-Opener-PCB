@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 3 | 47.89h | 13 |
+| Week 1 | Tier 3 | 47.79h | 13 |
 
 ## Contents
 
@@ -555,7 +555,7 @@ Also have just realised I've forgotten about the button, like in the code as wel
 
 ### 2026-12-14: # Started coding
 
-**3.72h**
+**3.62h**
 
 # Started coding
 
