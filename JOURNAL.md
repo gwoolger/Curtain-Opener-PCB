@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 3 | 53.89h | 14 |
+| Week 1 | Tier 3 | 54.89h | 14 |
 
 ## Contents
 
@@ -621,7 +621,7 @@ Also what I did very much appreciate is that the actual firmware transfer from t
 
 ### 2026-12-30: # A whole load of testing
 
-**6h**
+**7h**
 
 # A whole load of testing
 
@@ -638,6 +638,10 @@ Then in the end I bodged a wire connection around from that module to the unders
 Not really sure how you get a good time representitive photo of this, but here one with my multimeter leads
 
 ![image](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/f7de37597fc82eb87628fe054c92460d4c98b7fa0d98e257d11dd6f8de3cb0b8.jpg)
+
+Yeah this multimeter got a lot of use:
+
+![image](https://halflife.hackclub-assets.com/sessions/QXCoV5Opaf2tVWRHLncynf97ZTE9HKDO/e25b6b4e2dc41e5440a57214ae57bab42e7733e9f7210aeb8d5cad8dc6630495.jpg)
 
 Was literally just going through with the multimeter set to the conenctions mode, so was just checking that everything was connected etc, and beeped. Which not everything did
 
